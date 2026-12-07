@@ -1,38 +1,85 @@
-# 👋 Oii! Eu sou o Gustavo!
-
-Estudante de **Sistemas de Informação na PUC Minas** e apaixonado por tecnologia.
-
-Atualmente, estou aprimorando meus conhecimentos em desenvolvimento de software, banco de dados e infraestrutura de TI. Estou sempre buscando aprender novas tecnologias e desenvolver projetos que contribuam para minha evolução profissional.
-
-<div style="display: inline_block"><br>
-  <img align="center" alt="Gustavo-HTML" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Gustavo-CSS" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Gustavo-JS" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
-  <img align="center" alt="Gustavo-Csharp" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt="Gustavo-Python" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Gustavo-MySQL" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-  <img align="center" alt="Gustavo-Firebase" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg">
-  <img align="center" alt="Gustavo-Git" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-</div>
-
-
-##
-
-## Entre em contato comigo!
+<br clear="both">
 
 <div>
-  <a href="https://github.com/gustavoftn" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-  <a href="mailto:gustavofortini013@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-</a>
-  <a href="https://www.linkedin.com/in/gustavo-fortini-9637a044a/?utm_source=chatgpt.com" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="https://instagram.com/gusttaftn" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank">
-  </a>
-  
+  <img style="width: 100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=header&reversal=true&text=🧑🏾‍💻%20Gustavo%20Fortini%20T.%20Moreira&fontSize=30&fontColor=FFFFFF&fontAlign=50&fontAlignY=70&color=0:000000,100:555555" alt="Banner Gustavo Fortini" />
+</div>
 
+<h3 align="center">Desenvolvedor de Sistemas</h3>
+
+<p align="left">
+  Olá! Sou Gustavo Fortini, estudante de <strong>Sistemas de Informação na PUC Minas</strong>.
+  <br><br>
+  Tenho interesse em <strong>desenvolvimento de software, aplicações web, APIs e banco de dados</strong>. Gosto de transformar ideias em projetos funcionais, explorar novas tecnologias e desenvolver soluções que facilitem o dia a dia.
+  <br><br>
+  Também possuo experiência com <strong>suporte técnico, manutenção de hardware e software</strong> e <strong>infraestrutura de redes</strong>. Atualmente, estou aprimorando meus conhecimentos em programação e buscando evoluir constantemente na área de tecnologia.
+</p>
+
+---
+
+### 🛠️ Projetos 
+
+* ⚫⚪ **GaloFrame
+):** Aplicação web que reúne a agenda, os resultados e as estatísticas do Galo, desenvolvida em HTML, CSS e JavaScript. Consome dados assíncronos da API da ESPN por uma função serverless própria.
+
+<br>
+
+<div align="center">
+  <!-- Front-End -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" height="45" alt="html5 logo" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" height="45" alt="css logo" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" height="45" alt="javascript logo" />
+  <img width="8" />
+
+  <!-- Back-End / Banco de Dados -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="45" alt="csharp logo" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="45" alt="nodejs logo" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="45" alt="mysql logo" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" height="45" alt="firebase logo" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="45" alt="supabase logo" />
+  <img width="8" />
+
+  <!-- Ferramentas -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="45" alt="git logo" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="45" alt="github logo" />
+</div>
+
+---
+
+### 📇 Entre em contato comigo
+
+<div align="center">
+  <a href="https://gustavofortini.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-Gustavo%20Fortini-00C853?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=00C853" height="34" alt="Portfólio" />
+  </a>
+
+  <img width="10" />
+
+  <a href="https://www.linkedin.com/in/gustavo-fortini-9637a044a/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="34" alt="LinkedIn" />
+  </a>
+
+  <img width="10" />
+
+  <a href="mailto:gustavofortini013@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="34" alt="Gmail" />
+  </a>
+</div>
+
+---
+
+### 📊 Estatísticas do Perfil
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=GustavoFortinii&style=for-the-badge&color=000000&label=VISUALIZA%C3%87%C3%95ES+DO+PERFIL" height="35" alt="Visitor Badge" />
+
+  <br><br>
+
+  <i>Transformando ideias em código e conhecimento em soluções.</i>
 </div>
