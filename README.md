@@ -16,10 +16,9 @@
 
 ---
 
-### 🛠️ Projetos 
+### 📋 Projetos 
 
-* ⚫⚪ **GaloFrame
-):** Aplicação web que reúne a agenda, os resultados e as estatísticas do Galo, desenvolvida em HTML, CSS e JavaScript. Consome dados assíncronos da API da ESPN por uma função serverless própria.
+* ⚫⚪ Galoday: Aplicação web que reúne a agenda, os resultados e as estatísticas do CLUBE ATLÉTICO MINEIRO, desenvolvida em HTML, CSS e JavaScript. Consome dados assíncronos da API da ESPN por uma função serverless própria.
 
 <br>
 
@@ -52,11 +51,11 @@
 
 ---
 
-### 📇 Entre em contato comigo
+### 📞 Entre em contato comigo
 
 <div align="center">
   <a href="https://gustavofortini.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-Gustavo%20Fortini-00C853?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=00C853" height="34" alt="Portfólio" />
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-Gustavo%20Fortini-00C853?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=00C853" height="34" alt="" />
   </a>
 
   <img width="10" />
