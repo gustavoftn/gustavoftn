@@ -18,7 +18,7 @@
 
 ### 📋 Projetos 
 
-* ⚫⚪ Galoday: Aplicação web que reúne a agenda, os resultados e as estatísticas do Atético - MG, desenvolvida em HTML, CSS e JavaScript. Consome dados assíncronos da API da ESPN por uma função serverless própria.
+* 🐔 Galoday: Aplicação web que reúne a agenda, os resultados e as estatísticas do Atético - MG, desenvolvida em HTML, CSS e JavaScript. Consome dados assíncronos da API da ESPN por uma função serverless própria.
 * 💵 Controle Finaneiro: Plataforma de gerencia financeira, desenvolvido para subtituir planilhas e controles feitos a mão.
 * 🦷 Gestão Odontologica: Plataforma de gestão de consultórios odontológicos. Conta com sistema de autenticação de usuários para acesso restrito ao gerenciamento de pacientes, agendamentos e rotinas clínicas.
 <br>
