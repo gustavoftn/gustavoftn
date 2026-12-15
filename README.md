@@ -67,7 +67,7 @@
 
   <img width="10" />
 
-  <a href="mailto:gustavofortini013@gmail.com">
+  <a href="mailto:gustavofortini.tech@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="34" alt="Gmail" />
   </a>
 </div>
