@@ -1,7 +1,7 @@
 <br clear="both">
 
 <div>
-  <img style="width: 100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=header&reversal=true&text=🧑🏾‍💻%20Gustavo%20Fortini%20T.%20Moreira&fontSize=30&fontColor=FFFFFF&fontAlign=50&fontAlignY=70&color=0:000000,100:555555" alt="Banner Gustavo Fortini" />
+  <img style="width: 100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=header&reversal=true&text=%20Gustavo%20Fortini%20T.%20Moreira&fontSize=30&fontColor=FFFFFF&fontAlign=50&fontAlignY=70&color=0:000000,100:555555" alt="Banner Gustavo Fortini" />
 </div>
 
 <h3 align="center">Desenvolvedor de Sistemas</h3>
